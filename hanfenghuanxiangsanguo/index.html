@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汉风幻想三国ol官方正版_正版下载安装_汉风幻想三国ol官网</title>
+<meta name="description" content="汉风幻想三国ol官方正版官网，提供正版客户端下载、版本更新公告、武将阵容攻略与玩家社区，体验三国题材幻想策略手游。">
+<meta name="keywords" content="汉风幻想三国ol官方正版,汉风幻想三国ol,三国手游,正版下载,武将攻略">
+<meta name="theme-color" content="#16305c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#16305c;
+  --brand-2:#2a5ca8;
+  --accent:#c9a227;
+  --accent-2:#f0c94a;
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --ink:#1a2233;
+  --ink-2:#4a5568;
+  --line:#dde3ee;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,48,92,.10);
+  --shadow-sm:0 4px 14px rgba(22,48,92,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem)}
+h2{font-size:clamp(1.3rem,1.05rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-2);color:#1a2233}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(120deg,rgba(22,48,92,.96),rgba(42,92,168,.94));
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1rem,.9rem + .6vw,1.35rem);
+  font-weight:800;letter-spacing:.5px;color:#fff;
+  white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent-2),#b8860b);
+  display:grid;place-items:center;color:#16305c;font-weight:900;font-size:1rem;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:#e7edf9;font-size:.94rem;padding:.5rem .8rem;border-radius:9px;
+  transition:background .2s ease,color .2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.nav a[aria-current="true"]{background:rgba(240,201,74,.2);color:var(--accent-2)}
+.menu-btn{
+  display:none;margin-left:auto;background:rgba(255,255,255,.14);color:#fff;
+  border:1px solid rgba(255,255,255,.25);border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#14305c;padding:.6rem .9rem 1rem;
+    border-bottom:1px solid rgba(255,255,255,.12);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(180deg,rgba(16,34,66,.86),rgba(16,34,66,.72)),
+    url("https://images.unsplash.com/photo-1518987048-93e29699e79a?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem);
+  align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(240,201,74,.18);border:1px solid rgba(240,201,74,.5);
+  color:var(--accent-2);padding:.32rem .8rem;border-radius:999px;font-size:.85rem;
+  margin-bottom:1rem;
+}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero p.lead{color:#dbe6f7;font-size:clamp(1rem,.95rem + .3vw,1.15rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent-2),#c9a227);color:#16305c;box-shadow:0 8px 22px rgba(201,162,39,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,162,39,.5)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.2rem}
+.hero-stats div strong{display:block;font-size:clamp(1.2rem,1rem + .8vw,1.7rem);color:var(--accent-2)}
+.hero-stats div span{font-size:.85rem;color:#c2d1e8}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/11;object-fit:cover}
+.hero-card p{font-size:.82rem;color:#cbd8ec;margin:.7rem 0 0}
+
+/* ---------- Section shell ---------- */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2)}
+.bg-white{background:var(--surface)}
+.bg-tint{background:linear-gradient(180deg,#eef2fa,#f7f9fd)}
+
+/* ---------- Cards / grid ---------- */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){.grid-4,.grid-3,.grid-2{grid-template-columns:1fr}.hero-inner{grid-template-columns:1fr}}
+
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d1e8}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem}
+.card .k{color:var(--accent);font-weight:700}
+
+/* ---------- Feature list ---------- */
+.feature{display:flex;gap:1rem;align-items:flex-start}
+.feature .ico{
+  flex:0 0 auto;width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#dfe8f8,#f5f8fd);color:var(--brand-2);font-size:1.2rem;font-weight:800;
+  border:1px solid var(--line);
+}
+.feature h3{margin-bottom:.3rem}
+
+/* ---------- Media block ---------- */
+.media-block{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+@media (max-width:820px){.media-block{grid-template-columns:1fr}}
+.media-block img{border-radius:16px;box-shadow:var(--shadow)}
+.media-block figcaption{font-size:.82rem;color:var(--ink-2);margin-top:.5rem}
+
+/* ---------- Filter / search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:.72rem .95rem .72rem 2.4rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(42,92,168,.14)}
+.search-box .mag{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:#8b9ab5;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.48rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-tip{color:var(--ink-2);padding:1.2rem 0;font-size:.92rem;display:none}
+
+/* ---------- Hero list cards (武将) ---------- */
+.hero-card-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.hero-card-item:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.hero-card-item img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card-item .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.hero-card-item .body h3{margin:0;font-size:1.08rem;color:var(--brand)}
+.hero-card-item .body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.tagline{display:inline-flex;align-items:center;font-size:.75rem;font-weight:700;color:var(--brand-2);
+  background:#e9f0fb;border-radius:6px;padding:.15rem .5rem;align-self:flex-start}
+.hero-card-item .meta{display:flex;gap:.6rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem .75rem;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f4f8ff}
+.mini-btn.liked{color:#c0392b;border-color:#f2c3bd;background:#fdf1f0}
+.mini-btn.saved{color:var(--accent);border-color:#e8d59a;background:#fdf9ec}
+
+/* ---------- Timeline / news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:88px 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{border-color:#c3d1e8;box-shadow:var(--shadow-sm)}
+.news-date{
+  text-align:center;background:#eef3fc;border-radius:10px;padding:.5rem .3rem;color:var(--brand-2);
+}
+.news-date strong{display:block;font-size:1.25rem;line-height:1.1}
+.news-date span{font-size:.75rem}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem;color:var(--brand)}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+@media (max-width:560px){.news-item{grid-template-columns:1fr;gap:.6rem}.news-date{display:flex;gap:.6rem;align-items:baseline;justify-content:center}}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .plus{color:var(--accent);transition:transform .22s ease;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.3rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{max-height:400px;padding:0 1.3rem 1.15rem}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#12294f,#2a5ca8);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#d5e2f6;margin:0;max-width:52ch}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0f2242;color:#b9c9e2;padding:2.6rem 0 2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8ea4c4;
+}
+
+/* ---------- Toast & Top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16305c;color:#fff;padding:.75rem 1.3rem;border-radius:11px;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);font-size:.92rem;z-index:200;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  border:1px solid rgba(240,201,74,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:1px solid rgba(255,255,255,.25);
+  display:grid;place-items:center;font-size:1.1rem;cursor:pointer;z-index:120;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">汉</span>
+      汉风幻想三国ol官方正版
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#intro" aria-current="true">游戏简介</a>
+      <a href="#features">特色玩法</a>
+      <a href="#heroes">武将图鉴</a>
+      <a href="#news">版本资讯</a>
+      <a href="#guide">新手指引</a>
+      <a href="#faq">常见问题</a>
+      <a href="#download">正版下载</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="intro">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">◆ 官方正版 · 稳定运营 · 数据互通</span>
+        <h1>汉风幻想三国ol官方正版</h1>
+        <p class="lead">汉风幻想三国ol官方正版是一款以东汉末年群雄割据为背景的幻想策略手游。玩家从一城一地起步，招募三国名将，编组骑兵、盾卫、谋士、弓弩四大兵种，在沙盘地图上完成屯田、筑城、剿匪与国战。官方正版客户端提供账号安全保护、跨平台数据同步与长期版本更新服务，让每一次排兵布阵都有据可依。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">立即获取官方正版</a>
+          <a class="btn btn-ghost" href="#heroes">查看武将图鉴</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>可招募武将</span></div>
+          <div><strong>4</strong><span>兵种克制体系</span></div>
+          <div><strong>18</strong><span>历史剧本章节</span></div>
+          <div><strong>7×24</strong><span>官方客服值守</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=60" alt="汉风幻想三国ol官方正版中的古代城池与军团沙盘场景" loading="lazy" width="900" height="620">
+        <p>官方正版沙盘地图：真实还原黄河流域、荆襄水网与江东丘陵三类地形，行军路线与补给线一目了然。</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bg-white" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2>汉风幻想三国ol官方正版的四大核心体验</h2>
+        <p>区别于市面上同类的三国题材产品，汉风幻想三国ol官方正版把「汉风」作为整体视觉与叙事基调，将汉瓦、竹简、漆器纹样融入界面，把幻想元素落在兵种进阶与技能演出上，而非停留在皮肤层面。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">壹</div>
+          <div>
+            <h3>兵种克制与阵型站位</h3>
+            <p>骑兵冲击弓弩、弓弩压制盾卫、盾卫牵制骑兵、谋士破防全场，四条克制链构成战斗底层逻辑。前排三人、中排三人、后排交替输出，站位不同会导致同一套阵容产生完全不同的战果。汉风幻想三国ol官方正版在战斗结算界面提供逐回合回放，方便复盘每一次出手顺序。</p>
+          </div>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">贰</div>
+          <div>
+            <h3>主城经营与屯田体系</h3>
+            <p>主城由议事厅、粮仓、铁匠铺、书院、市集五类建筑构成。议事厅决定其他建筑等级上限，书院解锁兵法研究，市集影响资源兑换比例。官方正版加入了自动屯田与夜间护田机制，即使离线也能保住大部分粮草产出，适合上班族利用碎片时间经营。</p>
+          </div>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">叁</div>
+          <div>
+            <h3>剧本式国战与同盟协作</h3>
+            <p>按赛季开放「黄巾之乱」「官渡对峙」「赤壁连环」等历史剧本，每个剧本拥有独立的地图规则与胜利条件。同盟可申报运输队、设置防线与共享侦察情报。汉风幻想三国ol官方正版坚持不卖战力直购，赛季结算奖励主要面向参与度与团队贡献。</p>
+          </div>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">肆</div>
+          <div>
+            <h3>武将养成与典藏皮肤</h3>
+            <p>每名武将拥有基础属性、天赋词条与专属技能三部分成长空间。突破需要同名碎片与兵法残卷，皮肤则采用汉风纹样重新绘制立绘与技能特效。官方正版的皮肤仅改变外观与部分演出效果，不影响数值，保证竞技公平。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="heroes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Hero Archive</span>
+        <h2>汉风幻想三国ol官方正版武将图鉴</h2>
+        <p>以下为官方正版当前赛季可获取的部分武将。点击标签可按兵种筛选，使用搜索框输入姓名、朝代或技能关键词即可实时过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="heroSearch">搜索武将</label>
+          <input type="search" id="heroSearch" placeholder="搜索武将姓名、兵种或技能…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="兵种筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="骑兵" aria-pressed="false">骑兵</button>
+          <button class="chip" data-filter="盾卫" aria-pressed="false">盾卫</button>
+          <button class="chip" data-filter="谋士" aria-pressed="false">谋士</button>
+          <button class="chip" data-filter="弓弩" aria-pressed="false">弓弩</button>
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="heroGrid">
+        <article class="hero-card-item" data-type="骑兵" data-tags="吕布 骑兵 并州 破阵 突击">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版骑兵武将吕布的战斗姿态立绘" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">骑兵 · 传说</span>
+            <h3>吕布</h3>
+            <p>并州铁骑主将，技能「破阵」可对敌方前排造成三段无视护甲伤害，是赛季前期最强的突击核心。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">1682</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-card-item" data-type="谋士" data-tags="诸葛亮 谋士 荆州 八阵 火攻">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版谋士诸葛亮在星象台推演阵法的场景" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">谋士 · 传说</span>
+            <h3>诸葛亮</h3>
+            <p>八阵图与火攻兼备，技能可为全体友军附加「借势」增伤符号，适合搭配高爆发弓弩阵容。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">2417</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-card-item" data-type="盾卫" data-tags="关羽 盾卫 荆州 青龙 反击">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版盾卫武将关羽驻守城门的形象" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">盾卫 · 精英</span>
+            <h3>关羽</h3>
+            <p>前排铁壁，受击时触发「青龙反制」，对攻击者附加流血。城池防守战中出场率长期位居前五。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">1934</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-card-item" data-type="弓弩" data-tags="黄忠 弓弩 长沙 连珠 远射">
+          <img src="https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版弓弩武将黄忠在城头连珠射击" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">弓弩 · 精英</span>
+            <h3>黄忠</h3>
+            <p>连珠箭可连续削减敌方后排谋士，对粮草运输队有额外伤害加成，是夜袭战术的最佳执行者。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">1358</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-card-item" data-type="骑兵" data-tags="赵云 骑兵 常山 突围 援护">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版骑兵武将赵云带队突围的战场画面" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">骑兵 · 精英</span>
+            <h3>赵云</h3>
+            <p>拥有「突围」与「援护」双形态，可在濒危时自动换位保护后排，泛用性极高的过渡主将。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">2208</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-card-item" data-type="谋士" data-tags="周瑜 谋士 江东 火攻 连环">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版谋士周瑜在水寨指挥火攻" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">谋士 · 传说</span>
+            <h3>周瑜</h3>
+            <p>水战场景中技能范围扩大一格，燃烧效果可持续三回合，与弓弩阵容搭配能形成持续压制。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">1876</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-card-item" data-type="盾卫" data-tags="典韦 盾卫 宛城 死战 嘲讽">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版盾卫武将典韦据守营门的形象" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">盾卫 · 稀有</span>
+            <h3>典韦</h3>
+            <p>技能「死战」可在生命低于三成时嘲讽全体敌方，为后排争取关键的两回合输出窗口。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">1129</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-card-item" data-type="弓弩" data-tags="孙尚香 弓弩 江东 连环弩 破甲">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=60" alt="汉风幻想三国ol官方正版弓弩武将孙尚香在林间试射连环弩" loading="lazy" width="700" height="525">
+          <div class="body">
+            <span class="tagline">弓弩 · 稀有</span>
+            <h3>孙尚香</h3>
+            <p>「连环弩」对同一目标连续出手时伤害递增，适合清理矿点守军与低阶匪徒，前期效率极高。</p>
+            <div class="meta">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="num">1547</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到符合条件的武将，请尝试更换关键词或切换兵种标签。</p>
+    </div>
+  </section>
+
+  <section class="bg-tint" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Version News</span>
+        <h2>汉风幻想三国ol官方正版版本资讯与活动公告</h2>
+        <p>官方正版保持每两月一个大版本的更新频率，内容包括剧本轮换、武将平衡调整、服务器优化与限时活动。以下为近期公告摘要。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>03</strong><span>12月</span></div>
+          <div>
+            <h3>「赤壁连环」剧本开启，水战地形与连环火攻同步上线</h3>
+            <p>本次版本在荆襄水网加入可破坏的连环船位，火攻类技能对连环船位造成额外伤害。谋士系武将在水战中的作用被重新评估，周瑜、诸葛亮、庞统获得技能描述更新。官方正版同步开放赛季通行证与累计登录奖励，活动持续至次年一月中旬。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>21</strong><span>11月</span></div>
+          <div>
+            <h3>兵种克制系数微调，骑兵对弓弩的压制由 1.35 调整为 1.30</h3>
+            <p>针对高段位对战中骑兵过于集中的情况，官方正版对克制系数做出小幅回调，同时提升盾卫的减伤下限。调整后骑兵冲锋仍具备先手优势，但不再出现一刀清空后排的极端情况。详细数值已在游戏内战斗公式说明中公示。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>08</strong><span>11月</span></div>
+          <div>
+            <h3>账号安全中心升级，新增设备锁与二次验证</h3>
+            <p>为降低盗号风险，汉风幻想三国ol官方正版上线设备锁功能，绑定常用终端后异地登录需短信验证。同时官方提醒玩家切勿通过非官方渠道购买账号或代充，正版客户端不会以任何理由要求玩家提供密码。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>26</strong><span>10月</span></div>
+          <div>
+            <h3>主城屯田收益优化，夜间护田时长延长至八小时</h3>
+            <p>根据玩家反馈，官方正版将离线护田时长由六小时延长至八小时，并新增粮仓溢出提醒。书院兵法研究队列上限由两组提升至三组，减少了等待时间过长带来的挫败感，适合节奏较慢的经营型玩家。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>12</strong><span>10月</span></div>
+          <div>
+            <h3>玩家共建计划开启，提交平衡性建议可获专属称号</h3>
+            <p>官方正版设立共建反馈入口，玩家可针对武将技能、副本难度与界面交互提交建议。被采纳的建议将在版本更新说明中署名，并发放「汉风谋士」称号与少量元宝奖励，旨在让版本迭代更贴近真实玩家的体验。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Beginner Guide</span>
+        <h2>新手指引：如何顺利开始汉风幻想三国ol官方正版旅程</h2>
+        <p>官方正版的新手期大约持续七天，核心目标是稳定主城产出、组建一支能打匪徒的完整队伍，并加入一个活跃同盟。以下分阶段说明。</p>
+      </div>
+
+      <div class="media-block">
+        <div>
+          <h3>第一阶段：主城与资源</h3>
+          <p>进入游戏后优先把议事厅升至三级，其余建筑跟随上限补齐。粮草与铁矿是前期最紧缺的两项资源，建议将屯田队派往距离主城两格以内的地块，缩短运输时间。市集在二级之后开放资源兑换，遇到铁矿不足时可用盈余粮草兑换，但兑换比例每日递减，需注意节奏。</p>
+          <h3>第二阶段：组建首支队伍</h3>
+          <p>新手引导赠送的弓弩与盾卫可直接组成基础阵型，前排一人承伤，后排两人输出。若在十连抽中取得骑兵主将，可将骑兵放在中排偏侧位置，利用先手移动切掉对方弓弩。汉风幻想三国ol官方正版在前十次抽取中提供保底机制，确保新手至少获得一名精英级武将。</p>
+          <h3>第三阶段：加入同盟参与国战</h3>
+          <p>开服第三天后同盟报名开放，建议选择活跃度高的同盟并主动承担侦察与运输任务。参与国战即便战败也能获得参与奖励，是资源积累的重要补充。官方正版对同盟成员有保护机制，盟主无法强制驱逐长期在线成员。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=60" alt="汉风幻想三国ol官方正版新手指引中的主城建筑布局示意" loading="lazy" width="900" height="600">
+          <figcaption>主城建筑布局示意：议事厅居中，粮仓与铁匠铺分列两侧，书院与市集靠近城门，便于日常操作。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于汉风幻想三国ol官方正版的常见问题</h2>
+        <p>以下问题整理自官方客服高频咨询，点击标题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          如何确认下载的是汉风幻想三国ol官方正版？
+          <span class="plus" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">官方正版客户端仅通过官网渠道与官方认证的应用商店分发。安装后首次启动会显示官方标识与版本号，登录界面提供账号安全中心的入口。如遇询问账号密码、索要验证码或要求在第三方页面充值的，均非官方行为。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          换手机后游戏数据会丢失吗？
+          <span class="plus" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">不会。汉风幻想三国ol官方正版的角色数据绑定在账号下，换设备后使用同一账号登录即可恢复主城、武将、资源与同盟关系。跨平台互通已在安卓与桌面端之间开放，iOS 端进度同步视版本计划逐步推进。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          游戏是否包含需要付费才能获得的强力内容？
+          <span class="plus" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">官方正版坚持不设付费专属武将，所有武将均可通过剧本任务、赛季结算与图鉴收集获得。付费内容主要集中在外观皮肤、建筑装饰与便捷类道具上，不直接提升战斗数值。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          离线时主城会被攻击吗？
+          <span class="plus" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">常规资源区设有护田机制，离线八小时内不会因匪徒刷新而损失大量粮草。国战期间同盟领土内的主城受同盟防线保护，若防线被突破，需及时上线调整驻军与侦察布置。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          遇到网络异常或战斗结算报错怎么办？
+          <span class="plus" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">可在游戏内「设置-问题反馈」中提交日志，官方会在两个工作日内回复。若因服务器波动导致奖励未到账，系统会在次日自动补发，玩家无需重复操作。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>获取汉风幻想三国ol官方正版</h2>
+          <p>选择与你设备匹配的客户端，安装后使用账号登录即可进入历史剧本。官方正版提供完整的新手引导与客服支持，遇到任何问题都可以通过页面底部渠道反馈。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" data-download="安卓版">下载安卓官方正版</button>
+          <button class="btn btn-ghost" type="button" data-download="桌面版">下载桌面互通版</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2rem">
+        <article class="card">
+          <h3>安卓官方正版</h3>
+          <p>适配主流机型，支持手势操作与低电量模式，安装包经过官方签名校验。建议预留约 3GB 存储空间用于资源包解压。</p>
+        </article>
+        <article class="card">
+          <h3>桌面互通版</h3>
+          <p>与移动端数据同步，支持更大分辨率下的沙盘视野，适合长时间经营与国战指挥。使用同一账号登录即可延续进度。</p>
+        </article>
+        <article class="card">
+          <h3>账号与安全</h3>
+          <p>开启设备锁与二次验证可显著降低被盗风险。官方不会通过任何私聊渠道索取验证码，请认准官方正版入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>汉风幻想三国ol官方正版</h4>
+        <p style="font-size:.9rem;color:#a9bcd8">以汉风美学呈现东汉末年的群雄争霸，专注正版运营与公平竞技。官方正版坚持内容可查、数值公开、账号可护，为每一位玩家提供稳定的长期游戏环境。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">游戏简介</a></li>
+          <li><a href="#features">特色玩法</a></li>
+          <li><a href="#heroes">武将图鉴</a></li>
+          <li><a href="#news">版本资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩家服务</h4>
+        <ul>
+          <li><a href="#guide">新手指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">正版下载</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版本与合规</h4>
+        <ul>
+          <li>当前版本：赤壁连环赛季</li>
+          <li>更新日期：2026年12月3日</li>
+          <li>适龄提示：13岁以上</li>
+          <li>健康游戏建议：合理安排时间</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 汉风幻想三国ol官方正版 · 保留所有权利</span>
+      <span>官方正版客户端 · 数据互通 · 客服全天值守</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "汉风幻想三国ol官方正版",
+      "url": "https://www.hanfengsanguo.example/",
+      "inLanguage": "zh-CN",
+      "description": "汉风幻想三国ol官方正版官网，提供正版客户端下载、版本更新公告、武将阵容攻略与玩家社区。"
+    },
+    {
+      "@type": "Organization",
+      "name": "汉风幻想三国ol官方正版",
+      "url": "https://www.hanfengsanguo.example/",
+      "description": "汉风幻想三国ol官方正版运营团队，负责游戏版本更新、账号安全与玩家服务。"
+    },
+    {
+      "@type": "VideoGame",
+      "name": "汉风幻想三国ol官方正版",
+      "genre": ["策略", "卡牌", "国战"],
+      "operatingSystem": ["Android", "Windows"],
+      "gamePlatform": ["移动端", "桌面端"],
+      "publisher": { "@type": "Organization", "name": "汉风幻想三国ol官方正版" }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateCurrent(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', updateCurrent, {passive:true});
+  updateCurrent();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 武将搜索与标签筛选 ---------- */
+  var heroGrid = document.getElementById('heroGrid');
+  var cards = Array.prototype.slice.call(heroGrid.querySelectorAll('.hero-card-item'));
+  var searchInput = document.getElementById('heroSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var typeOk = (currentFilter === 'all' || type === currentFilter);
+      var qOk = (!q || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1);
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  heroGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var num = btn.querySelector('.num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(num.textContent, 10);
+      if(pressed){
+        num.textContent = count - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ ';
+      }else{
+        num.textContent = count + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ ';
+        showToast('已为这名武将点赞');
+      }
+    }
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(expanded) panel.classList.remove('open');
+      else panel.classList.add('open');
+    });
+  });
+
+  /* ---------- 下载按钮反馈 ---------- */
+  document.querySelectorAll('[data-download]').forEach(function(b){
+    b.addEventListener('click', function(){
+      showToast('正在为你准备' + b.getAttribute('data-download') + '，请稍候…');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
